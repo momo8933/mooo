@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Photoshop Projects</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#0b0b0b;
+    color:white;
+}
+
+/* BUTTONS */
+.filter-btns{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    flex-wrap:wrap;
+    padding:20px;
+    position:sticky;
+    top:0;
+    background:#000;
+    z-index:1000;
+}
+
+.filter-btn{
+    padding:10px 20px;
+    border-radius:30px;
+    border:1px solid #444;
+    background:#171717;
+    color:white;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.filter-btn:hover{
+    background:#d33636;
+}
+
+/* TITLE */
+h1{
+    text-align:center;
+    margin:30px 0;
+}
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:20px;
+}
+
+.grid img{
+    width:100%;
+    border-radius:15px;
+    transition:.3s;
+    cursor:pointer;
+}
+
+.grid img:hover{
+    transform:scale(1.03);
+}
+
+/* POPUP */
+.popup{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.9);
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+}
+
+.popup img{
+    max-width:90%;
+    max-height:90%;
+    border-radius:15px;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- BUTTONS -->
+<div class="filter-btns">
+
+    <button class="filter-btn" onclick="window.location.href='index.html#projects'">All</button>
+    <button class="filter-btn" onclick="window.location.href='illustrator.html'">Illustrator</button>
+    <button class="filter-btn" onclick="window.location.href='photoshop.html'">Photoshop</button>
+    <button class="filter-btn" onclick="window.location.href='premiere.html'">Premiere</button>
+    <button class="filter-btn" onclick="window.location.href='ai.html'">AI</button>
+    <button class="filter-btn" onclick="window.location.href='Photography.html'">Photography</button>
+
+</div>
+
+<h1>Photoshop Projects</h1>
+
+<!-- GALLERY -->
+<div class="grid">
+
+    <img src="AdobePhotoshop/1.jpg" onclick="openPopup(this)">
+    <img src="AdobePhotoshop/2.jpg" onclick="openPopup(this)">
+    <img src="AdobePhotoshop/3.jpg" onclick="openPopup(this)">
+    <img src="AdobePhotoshop/4.png" onclick="openPopup(this)">
+    <img src="AdobePhotoshop/5.png" onclick="openPopup(this)">
+    <img src="AdobePhotoshop/6.png" onclick="openPopup(this)">
+    <img src="AdobePhotoshop/7.jpg" onclick="openPopup(this)">
+    <img src="AdobePhotoshop/8.png" onclick="openPopup(this)">
+    <img src="AdobePhotoshop/9.jpg" onclick="openPopup(this)">
+    <img src="AdobePhotoshop/10.jpg" onclick="openPopup(this)">
+    <img src="AdobePhotoshop/11.png" onclick="openPopup(this)">
+    <img src="AdobePhotoshop/12.png" onclick="openPopup(this)">
+    <img src="AdobePhotoshop/13.png" onclick="openPopup(this)">
+    <img src="AdobePhotoshop/14.png" onclick="openPopup(this)">
+    <img src="AdobePhotoshop/15.jpg" onclick="openPopup(this)">
+    <img src="AdobePhotoshop/16.png" onclick="openPopup(this)">
+    <img src="AdobePhotoshop/17.png" onclick="openPopup(this)">
+    <img src="AdobePhotoshop/18.png" onclick="openPopup(this)">
+    <img src="AdobePhotoshop/19.png" onclick="openPopup(this)">
+
+</div>
+
+<!-- POPUP -->
+<div class="popup" id="popup" onclick="closePopup()">
+    <img id="popupImg">
+</div>
+
+<script>
+function openPopup(img){
+    document.getElementById("popup").style.display = "flex";
+    document.getElementById("popupImg").src = img.src;
+}
+
+function closePopup(){
+    document.getElementById("popup").style.display = "none";
+}
+</script>
+</body>
+</html>

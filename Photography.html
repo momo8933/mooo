@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Photography Projects</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#0b0b0b;
+    color:white;
+}
+
+/* BUTTONS */
+.filter-btns{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    flex-wrap:wrap;
+    padding:20px;
+    position:sticky;
+    top:0;
+    background:#000;
+    z-index:1000;
+}
+
+.filter-btn{
+    padding:10px 20px;
+    border-radius:30px;
+    border:1px solid #444;
+    background:#171717;
+    color:white;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.filter-btn:hover{
+    background:#d33636;
+}
+
+/* TITLE */
+h1{
+    text-align:center;
+    margin:30px 0;
+}
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:20px;
+}
+
+.grid img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:15px;
+    transition:.3s;
+    cursor:pointer;
+}
+
+.grid img:hover{
+    transform:scale(1.03);
+}
+
+/* POPUP */
+.popup{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.9);
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+}
+
+.popup img{
+    max-width:90%;
+    max-height:90%;
+    border-radius:15px;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- BUTTONS -->
+<div class="filter-btns">
+
+    <button class="filter-btn" onclick="window.location.href='index.html#projects'">All</button>
+    <button class="filter-btn" onclick="window.location.href='illustrator.html'">Illustrator</button>
+    <button class="filter-btn" onclick="window.location.href='photoshop.html'">Photoshop</button>
+    <button class="filter-btn" onclick="window.location.href='premiere.html'">Premiere</button>
+    <button class="filter-btn" onclick="window.location.href='ai.html'">AI</button>
+    <button class="filter-btn" onclick="window.location.href='Photography.html'">Photography</button>
+
+</div>
+
+<h1>Photography Projects</h1>
+
+<!-- GALLERY -->
+<div class="grid">
+
+    <img src="Photography/1.jpg" onclick="openPopup(this)">
+    <img src="Photography/2.jpg" onclick="openPopup(this)">
+    <img src="Photography/3.jpg" onclick="openPopup(this)">
+    <img src="Photography/4.jpg" onclick="openPopup(this)">
+    <img src="Photography/5.jpg" onclick="openPopup(this)">
+    <img src="Photography/6.jpg" onclick="openPopup(this)">
+    <img src="Photography/7.jpg" onclick="openPopup(this)">
+    <img src="Photography/8.jpg" onclick="openPopup(this)">
+    <img src="Photography/9.jpg" onclick="openPopup(this)">
+    <img src="Photography/10.jpg" onclick="openPopup(this)">
+    <img src="Photography/11.jpg" onclick="openPopup(this)">
+    <img src="Photography/12.jpg" onclick="openPopup(this)">
+    <img src="Photography/13.jpg" onclick="openPopup(this)">
+    <img src="Photography/14.jpg" onclick="openPopup(this)">
+    <img src="Photography/15.jpg" onclick="openPopup(this)">
+    <img src="Photography/16.jpg" onclick="openPopup(this)">
+    <img src="Photography/17.jpg" onclick="openPopup(this)">
+    <img src="Photography/18.jpg" onclick="openPopup(this)">
+    <img src="Photography/19.jpg" onclick="openPopup(this)">
+    <img src="Photography/20.jpg" onclick="openPopup(this)">
+    <img src="Photography/21.jpg" onclick="openPopup(this)">
+    <img src="Photography/22.jpg" onclick="openPopup(this)">
+    <img src="Photography/23.jpg" onclick="openPopup(this)">
+    <img src="Photography/24.jpg" onclick="openPopup(this)">
+    <img src="Photography/25.jpg" onclick="openPopup(this)">
+    <img src="Photography/26.jpg" onclick="openPopup(this)">
+    <img src="Photography/27.jpg" onclick="openPopup(this)">
+    <img src="Photography/28.jpg" onclick="openPopup(this)">
+    <img src="Photography/29.jpg" onclick="openPopup(this)">
+    <img src="Photography/30.jpg" onclick="openPopup(this)">
+    <img src="Photography/31.jpg" onclick="openPopup(this)">
+    <img src="Photography/32.jpg" onclick="openPopup(this)">
+    <img src="Photography/33.jpg" onclick="openPopup(this)">
+    <img src="Photography/34.jpg" onclick="openPopup(this)">
+    <img src="Photography/35.jpg" onclick="openPopup(this)">
+    <img src="Photography/36.jpg" onclick="openPopup(this)">
+    <img src="Photography/37.jpg" onclick="openPopup(this)">
+    <img src="Photography/38.jpg" onclick="openPopup(this)">
+    <img src="Photography/39.jpg" onclick="openPopup(this)">
+    <img src="Photography/40.jpg" onclick="openPopup(this)">
+    <img src="Photography/41.jpg" onclick="openPopup(this)">
+    <img src="Photography/42.jpg" onclick="openPopup(this)">
+    <img src="Photography/43.jpg" onclick="openPopup(this)">
+    <img src="Photography/44.jpg" onclick="openPopup(this)">
+    <img src="Photography/45.jpg" onclick="openPopup(this)">
+    <img src="Photography/46.jpg" onclick="openPopup(this)">
+    <img src="Photography/47.jpg" onclick="openPopup(this)">
+    <img src="Photography/48.jpg" onclick="openPopup(this)">
+    <img src="Photography/49.jpg" onclick="openPopup(this)">
+    <img src="Photography/50.jpg" onclick="openPopup(this)">
+    <img src="Photography/51.jpg" onclick="openPopup(this)">
+    <img src="Photography/52.jpg" onclick="openPopup(this)">
+    <img src="Photography/53.jpg" onclick="openPopup(this)">
+    <img src="Photography/54.jpg" onclick="openPopup(this)">
+    <img src="Photography/55.jpg" onclick="openPopup(this)">
+    <img src="Photography/56.jpg" onclick="openPopup(this)">
+
+</div>
+
+<!-- POPUP -->
+<div class="popup" id="popup" onclick="closePopup()">
+    <img id="popupImg">
+</div>
+
+<script>
+function openPopup(img){
+    document.getElementById("popup").style.display = "flex";
+    document.getElementById("popupImg").src = img.src;
+}
+
+function closePopup(){
+    document.getElementById("popup").style.display = "none";
+}
+/* MUSIC START AFTER FIRST CLICK */
+const music = document.getElementById("bgMusic");
+
+document.addEventListener("click", function () {
+    music.play();
+}, { once: true });
+
+</script>
+
+</body>
+</html>
